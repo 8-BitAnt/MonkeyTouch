@@ -8,12 +8,35 @@ This mod was made for 1.20.1 Forge.
 
 ## What's in the mod
 
-- **Monkey Touch enchantment** makes blocks drop a banana when you break them with the enchanted tool.
-- **Banana Pickaxe** turns each block you break into a banana drop.
-- **Netherite Infused Banana Pickaxe** has a 10% chance to drop a Netherite Infused Banana Nugget when you mine netherrack.
-- Banana, Netherite Infused Banana, and Netherite Infused Banana Nugget
-- Banana and Netherite Infused Banana armor sets
-- Block of Bananas and Block of Netherite Infused Bananas
+- Monkey Touch enchantment
+  - Breaking a block with an enchanted tool makes it drop a banana.
+
+## Regular Banana Stuff
+
+- Banana
+  - You can eat these, not the best food source.
+  - Can also craft them by turning Apples into Bananas.
+- Block of Bananas
+  - A good way to store them.
+- Banana Pickaxe
+  - Drops a banana for each block you break.
+
+- Banana Armor
+  - Includes a helmet, chestplate, leggings, and boots.
+
+## Netherite Banana Stuff
+
+- Netherite Infused Banana
+  - Can be made in a Smithing Table with a banana, template and netherite.
+  - When eaten you spit out the netherite ingot.
+- Block of Netherite Infused Bananas
+  - Store them if you have enough or use 3 for the OP pickaxe.
+- Netherite Infused Banana Pickaxe
+  - Very good pickaxe, when you mine netherrack with it you have a 10% chance to get Netherite Infused Banana Nuggets.
+- Netherite Infused Banana Nugget
+  - When you have 9 you can create a netherite infused banana.
+- Netherite Infused Banana Armor
+  - Better than a netherite set.
 
 ## Crafting recipes
 
