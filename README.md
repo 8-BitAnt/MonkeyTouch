@@ -1,7 +1,7 @@
 # Monkey Touch
 
-I made this as a joke using [MCreator](https://mcreator.net/).
-I originally made this mod for my friend on March 14th, 2025.
+I made this as a joke using [MCreator](https://mcreator.net/).<br>
+I originally made this mod for my friend on March 14th, 2025.<br>
 This mod was made for 1.20.1 Forge.
 
 ## What's in the mod
