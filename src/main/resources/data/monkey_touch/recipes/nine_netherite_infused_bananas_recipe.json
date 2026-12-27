@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "monkey_touch:block_of_netherite_infused_bananas"
+    }
+  ],
+  "result": {
+    "item": "monkey_touch:netherite_infused_banana",
+    "count": 9
+  }
+}

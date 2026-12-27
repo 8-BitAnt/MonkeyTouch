@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "monkey_touch:netherite_infused_banana"
+    }
+  },
+  "result": {
+    "item": "monkey_touch:block_of_netherite_infused_bananas",
+    "count": 1
+  }
+}

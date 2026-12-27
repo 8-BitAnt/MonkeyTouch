@@ -1,0 +1,545 @@
+{
+  "mod_elements": [
+    {
+      "name": "MonkeyTouch",
+      "type": "enchantment",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "monkey_touch",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/monkeytouch/enchantment/MonkeyTouchEnchantment.java"
+        ]
+      }
+    },
+    {
+      "name": "Banana",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "banana",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/monkey_touch/models/item/banana.json",
+          "src/main/java/net/mcreator/monkeytouch/item/BananaItem.java"
+        ]
+      }
+    },
+    {
+      "name": "MonkeyTouchProcedure",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "monkey_touch_procedure",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/monkeytouch/procedures/MonkeyTouchProcedureProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "BlockOfBanana",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_of_bananas",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/monkey_touch/loot_tables/blocks/block_of_bananas.json",
+          "src/main/resources/assets/monkey_touch/models/block/block_of_bananas.json",
+          "src/main/resources/assets/monkey_touch/models/item/block_of_bananas.json",
+          "src/main/resources/assets/monkey_touch/blockstates/block_of_bananas.json",
+          "src/main/java/net/mcreator/monkeytouch/block/BlockOfBananaBlock.java"
+        ]
+      }
+    },
+    {
+      "name": "NetheriteInfusedBanana",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "netherite_infused_banana",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/monkeytouch/item/NetheriteInfusedBananaItem.java",
+          "src/main/resources/assets/monkey_touch/models/item/netherite_infused_banana.json"
+        ]
+      }
+    },
+    {
+      "name": "BlockOfNetheriteInfusedBananas",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_of_netherite_infused_bananas",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/monkey_touch/models/item/block_of_netherite_infused_bananas.json",
+          "src/main/java/net/mcreator/monkeytouch/block/BlockOfNetheriteInfusedBananasBlock.java",
+          "src/main/resources/assets/monkey_touch/models/block/block_of_netherite_infused_bananas.json",
+          "src/main/resources/data/monkey_touch/loot_tables/blocks/block_of_netherite_infused_bananas.json",
+          "src/main/resources/assets/monkey_touch/blockstates/block_of_netherite_infused_bananas.json"
+        ]
+      }
+    },
+    {
+      "name": "BlockOfNetheriteInfusedBananasRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_of_netherite_infused_bananas_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/monkey_touch/recipes/block_of_netherite_infused_bananas_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "BlockOfBananasRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_of_bananas_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/monkey_touch/recipes/block_of_bananas_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "NetheriteInfusedBananaRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "netherite_infused_banana_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/monkey_touch/recipes/netherite_infused_banana_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "NineBananasRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "nine_bananas_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/monkey_touch/recipes/nine_bananas_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "NineNetheriteInfusedBananasRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "nine_netherite_infused_bananas_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/monkey_touch/recipes/nine_netherite_infused_bananas_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "BananaPickaxe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "banana_pickaxe",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/monkey_touch/models/item/banana_pickaxe.json",
+          "src/main/java/net/mcreator/monkeytouch/item/BananaPickaxeItem.java"
+        ]
+      }
+    },
+    {
+      "name": "BananaPickaxeRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "banana_pickaxe_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/monkey_touch/recipes/banana_pickaxe_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "BananaPickaxeProcedure",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "banana_pickaxe_procedure",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/monkeytouch/procedures/BananaPickaxeProcedureProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "AppleToBananaRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "apple_to_banana_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/monkey_touch/recipes/apple_to_banana_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "NetheriteInfusedBananaPickaxe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "netherite_infused_banana_pickaxe",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/monkeytouch/item/NetheriteInfusedBananaPickaxeItem.java",
+          "src/main/resources/assets/monkey_touch/models/item/netherite_infused_banana_pickaxe.json"
+        ]
+      }
+    },
+    {
+      "name": "NetheriteInfusedBananaPickaxeRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "netherite_infused_banana_pickaxe_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/monkey_touch/recipes/netherite_infused_banana_pickaxe_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "NetheriteInfusedBananaPickaxeProcedure",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "netherite_infused_banana_pickaxe_procedure",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/monkeytouch/procedures/NetheriteInfusedBananaPickaxeProcedureProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "NetheriteInfusedBananaNugget",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "netherite_infused_banana_nugget",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/monkey_touch/models/item/netherite_infused_banana_nugget.json",
+          "src/main/java/net/mcreator/monkeytouch/item/NetheriteInfusedBananaNuggetItem.java"
+        ]
+      }
+    },
+    {
+      "name": "NetheriteInfusedBananaRecipe2",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "netherite_infused_banana_recipe_2",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/monkey_touch/recipes/netherite_infused_banana_recipe_2.json"
+        ]
+      }
+    },
+    {
+      "name": "NineNetheriteInfusedBananaNuggets",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "nine_netherite_infused_banana_nuggets",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/monkey_touch/recipes/nine_netherite_infused_banana_nuggets.json"
+        ]
+      }
+    },
+    {
+      "name": "BananaArmor",
+      "type": "armor",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "banana_armor",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/monkey_touch/models/item/banana_armor_boots.json",
+          "src/main/java/net/mcreator/monkeytouch/item/BananaArmorItem.java",
+          "src/main/resources/assets/monkey_touch/models/item/banana_armor_chestplate.json",
+          "src/main/resources/assets/monkey_touch/models/item/banana_armor_leggings.json",
+          "src/main/resources/assets/monkey_touch/models/item/banana_armor_helmet.json"
+        ]
+      }
+    },
+    {
+      "name": "BananaHelmet",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "banana_helmet",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/monkey_touch/recipes/banana_helmet.json"
+        ]
+      }
+    },
+    {
+      "name": "BananaChestPlate",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "banana_chest_plate",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/monkey_touch/recipes/banana_chest_plate.json"
+        ]
+      }
+    },
+    {
+      "name": "BananaLeggings",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "banana_leggings",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/monkey_touch/recipes/banana_leggings.json"
+        ]
+      }
+    },
+    {
+      "name": "BananaBoots",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "banana_boots",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/monkey_touch/recipes/banana_boots.json"
+        ]
+      }
+    },
+    {
+      "name": "NetheriteInfusedBananaArmor",
+      "type": "armor",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "netherite_infused_banana_armor",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/monkeytouch/item/NetheriteInfusedBananaArmorItem.java",
+          "src/main/resources/assets/monkey_touch/models/item/netherite_infused_banana_armor_boots.json",
+          "src/main/resources/assets/monkey_touch/models/item/netherite_infused_banana_armor_chestplate.json",
+          "src/main/resources/assets/monkey_touch/models/item/netherite_infused_banana_armor_helmet.json",
+          "src/main/resources/assets/monkey_touch/models/item/netherite_infused_banana_armor_leggings.json"
+        ]
+      }
+    },
+    {
+      "name": "NBananaHelmet",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "n_banana_helmet",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/monkey_touch/recipes/n_banana_helmet.json"
+        ]
+      }
+    },
+    {
+      "name": "NBananaChestPlate",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "n_banana_chest_plate",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/monkey_touch/recipes/n_banana_chest_plate.json"
+        ]
+      }
+    },
+    {
+      "name": "NBananaLeggings",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "n_banana_leggings",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/monkey_touch/recipes/n_banana_leggings.json"
+        ]
+      }
+    },
+    {
+      "name": "NBananaBoots",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "n_banana_boots",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/monkey_touch/recipes/n_banana_boots.json"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [],
+  "tag_elements": {
+    "BLOCKS:minecraft:needs_diamond_tool": [
+      "~CUSTOM:BlockOfNetheriteInfusedBananas"
+    ],
+    "BLOCKS:minecraft:mineable/hoe": [
+      "~CUSTOM:BlockOfBanana"
+    ],
+    "BLOCKS:minecraft:mineable/pickaxe": [
+      "~CUSTOM:BlockOfNetheriteInfusedBananas"
+    ],
+    "ITEMS:minecraft:pickaxes": [
+      "~CUSTOM:NetheriteInfusedBananaPickaxe",
+      "~CUSTOM:BananaPickaxe"
+    ]
+  },
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {
+      "item.monkey_touch_enchantment.banana_armor_leggings": "Banana Leggings",
+      "item.monkey_touch_enchantment.netherite_infused_banana.description_0": "Even more yummy!",
+      "item.monkey_touch.banana_armor_helmet": "Banana Helmet",
+      "item.monkey_touch.netherite_infused_banana.description_0": "Even more yummy!",
+      "item.monkey_touch.netherite_infused_banana": "Netherite Infused Banana",
+      "item.monkey_touch_enchantment.netherite_infused_banana_armor_leggings": "Netherite Infused Banana Leggings",
+      "item.monkey_touch_enchantment.banana_pickaxe": "Banana Pickaxe",
+      "item.monkey_touch_enchantment.netherite_infused_banana_armor_helmet": "Netherite Infused Banana Helmet",
+      "block.monkey_touch_enchantment.block_of_netherite_infused_bananas": "Block Of Netherite Infused Bananas",
+      "item.monkey_touch_enchantment.banana_armor_chestplate": "Banana Chestplate",
+      "item.monkey_touch.banana_armor_boots": "Banana Boots",
+      "item.monkey_touch_enchantment.banana.description_0": "Yummy!",
+      "item.monkey_touch_enchantment.banana": "Banana",
+      "item.monkey_touch_enchantment.netherite_infused_banana_armor_boots": "Netherite Infused Banana Boots",
+      "item.monkey_touch.netherite_infused_banana_pickaxe": "Netherite Infused Banana Pickaxe",
+      "block.monkey_touch_enchantment.block_of_bananas": "Block Of Bananas",
+      "item.monkey_touch.banana_pickaxe": "Banana Pickaxe",
+      "item.monkey_touch_enchantment.netherite_infused_banana_nugget.description_0": "Even more yummy!",
+      "item.monkey_touch.netherite_infused_banana_armor_boots": "Netherite Infused Banana Boots",
+      "enchantment.monkey_touch.monkey_touch": "Monkey Touch",
+      "enchantment.monkey_touch_enchantment.monkey_touch": "Monkey Touch",
+      "item.monkey_touch_enchantment.netherite_infused_banana_pickaxe": "Netherite Infused Banana Pickaxe",
+      "item.monkey_touch.netherite_infused_banana_armor_helmet": "Netherite Infused Banana Helmet",
+      "block.monkey_touch.block_of_netherite_infused_bananas": "Block Of Netherite Infused Bananas",
+      "item.monkey_touch.banana_armor_leggings": "Banana Leggings",
+      "item.monkey_touch.netherite_infused_banana_armor_chestplate": "Netherite Infused Banana Chestplate",
+      "item.monkey_touch_enchantment.netherite_infused_banana_armor_chestplate": "Netherite Infused Banana Chestplate",
+      "item.monkey_touch.banana": "Banana",
+      "item.monkey_touch.netherite_infused_banana_armor_leggings": "Netherite Infused Banana Leggings",
+      "item.monkey_touch_enchantment.banana_armor_boots": "Banana Boots",
+      "item.monkey_touch.netherite_infused_banana_nugget": "Netherite Infused Banana Nugget",
+      "item.monkey_touch.banana_armor_chestplate": "Banana Chestplate",
+      "block.monkey_touch.block_of_bananas": "Block Of Bananas",
+      "item.monkey_touch_enchantment.netherite_infused_banana_nugget": "Netherite Infused Banana Nugget",
+      "item.monkey_touch_enchantment.netherite_infused_banana": "Netherite Infused Banana",
+      "item.monkey_touch_enchantment.banana_armor_helmet": "Banana Helmet",
+      "item.monkey_touch.banana.description_0": "Yummy!"
+    }
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "monkey_touch",
+    "modName": "Monkey Touch",
+    "version": "1.0.0",
+    "description": "Adds the Monkey Touch Enchantment to the game!",
+    "author": "Ant, MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "All Rights Reserved",
+    "serverSideOnly": false,
+    "modPicture": "guy2",
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "forge-1.20.1",
+    "credits": "Created using mod maker MCreator - https://mcreator.net/about",
+    "modElementsPackage": "net.mcreator.monkeytouch"
+  },
+  "mcreatorVersion": 202500113416
+}

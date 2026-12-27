@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "monkey_touch:block/banana",
+    "up": "monkey_touch:block/banana",
+    "north": "monkey_touch:block/banana",
+    "east": "monkey_touch:block/banana",
+    "south": "monkey_touch:block/banana",
+    "west": "monkey_touch:block/banana",
+    "particle": "monkey_touch:block/banana"
+  },
+  "render_type": "solid"
+}

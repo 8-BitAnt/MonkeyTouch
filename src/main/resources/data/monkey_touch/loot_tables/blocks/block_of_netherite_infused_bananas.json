@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "monkey_touch:blocks/block_of_netherite_infused_bananas",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "monkey_touch:block_of_netherite_infused_bananas"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "monkey_touch:item/dither_it_fi3ur-fruitsalad-banan2"
+  }
+}

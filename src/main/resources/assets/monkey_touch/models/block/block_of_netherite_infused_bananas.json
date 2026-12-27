@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "monkey_touch:block/dither_it_fi3ur-fruitsalad-ban3an2",
+    "up": "monkey_touch:block/dither_it_fi3ur-fruitsalad-ban3an2",
+    "north": "monkey_touch:block/dither_it_fi3ur-fruitsalad-ban3an2",
+    "east": "monkey_touch:block/dither_it_fi3ur-fruitsalad-ban3an2",
+    "south": "monkey_touch:block/dither_it_fi3ur-fruitsalad-ban3an2",
+    "west": "monkey_touch:block/dither_it_fi3ur-fruitsalad-ban3an2",
+    "particle": "monkey_touch:block/dither_it_fi3ur-fruitsalad-ban3an2"
+  },
+  "render_type": "solid"
+}

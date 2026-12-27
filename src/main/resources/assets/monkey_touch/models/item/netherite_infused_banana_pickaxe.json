@@ -1,0 +1,6 @@
+{
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "monkey_touch:item/output-onlinepngtools_4"
+  }
+}
