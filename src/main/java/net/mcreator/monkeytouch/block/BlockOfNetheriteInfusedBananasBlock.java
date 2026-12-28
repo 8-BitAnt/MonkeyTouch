@@ -1,4 +1,3 @@
-
 package net.mcreator.monkeytouch.block;
 
 import net.minecraft.world.level.block.state.BlockState;

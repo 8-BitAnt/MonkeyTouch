@@ -2,28 +2,25 @@
 **/build/
 !src/**/build/
 
-# Ignore Gradle GUI config
+# gradle gui config
 gradle-app.setting
 
-# Avoid ignoring Gradle wrapper jar file (.jar files are usually ignored)
+# keep the gradle wrapper jar
 !gradle-wrapper.jar
 
-# Avoid ignore Gradle wrappper properties
+# keep the gradle wrapper properties
 !gradle-wrapper.properties
 
-# Cache of project
+# project cache
 .gradletasknamecache
 
-# Eclipse Gradle plugin generated files
-# Eclipse Core
+# eclipse files
 .project
-# JDT-specific (Eclipse Java Development Tools)
 .classpath
 
-# Local Minecraft, MCreator and IDE files
+# local minecraft and ide files
 /run/
 /runs/
-/.mcreator/
 /.eclipse/
 /.settings/
 /.idea/

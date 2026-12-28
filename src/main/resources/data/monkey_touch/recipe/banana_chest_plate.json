@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a a",
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "monkey_touch:block_of_bananas"
+    }
+  },
+  "result": {
+    "id": "monkey_touch:banana_armor_chestplate",
+    "count": 1
+  }
+}
